@@ -1,0 +1,14 @@
+D:\нау\атсд\1\bin\Debug\net9.0\Program.exe
+D:\нау\атсд\1\bin\Debug\net9.0\Program.deps.json
+D:\нау\атсд\1\bin\Debug\net9.0\Program.runtimeconfig.json
+D:\нау\атсд\1\bin\Debug\net9.0\Program.dll
+D:\нау\атсд\1\bin\Debug\net9.0\Program.pdb
+D:\нау\атсд\1\obj\Debug\net9.0\Program.GeneratedMSBuildEditorConfig.editorconfig
+D:\нау\атсд\1\obj\Debug\net9.0\Program.AssemblyInfoInputs.cache
+D:\нау\атсд\1\obj\Debug\net9.0\Program.AssemblyInfo.cs
+D:\нау\атсд\1\obj\Debug\net9.0\Program.csproj.CoreCompileInputs.cache
+D:\нау\атсд\1\obj\Debug\net9.0\Program.dll
+D:\нау\атсд\1\obj\Debug\net9.0\refint\Program.dll
+D:\нау\атсд\1\obj\Debug\net9.0\Program.pdb
+D:\нау\атсд\1\obj\Debug\net9.0\Program.genruntimeconfig.cache
+D:\нау\атсд\1\obj\Debug\net9.0\ref\Program.dll
